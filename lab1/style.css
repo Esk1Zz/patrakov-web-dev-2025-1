@@ -1,0 +1,92 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Alan Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: black;
+}
+
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: left;
+    padding: 22px 0;
+    width: 100%;
+    margin: 0;
+}
+
+main {
+    padding: 20px 40px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+h1,
+h2 {
+    margin: 20px 20px 10px;
+    font-weight: 700;
+    color: black;
+}
+
+header {
+    margin: 0px;
+    padding: 10px;
+}
+
+nav {
+    margin: 0px;
+}
+
+nav a {
+    text-decoration: none;
+    font-family: "Alan Sans", sans-serif;
+    font-size: 17px;
+    color: black;
+    padding: 12px;
+}
+
+nav a:hover {
+    color: red;
+    border-radius: 5px;
+}
+
+.about img {
+    width: auto;
+    height: 450px;
+    margin: 20px 20px;
+    display: block;
+}
+
+.about p {
+    margin: 0px 20px;
+}
+
+.advantages ul {
+    margin-top: 10px;
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+table {
+    width: auto;
+    border-collapse: collapse;
+    margin: 20px 20px;
+    font-size: 15px;
+}
+
+th,
+td {
+    border: 1px solid black;
+    padding: 8px 12px;
+    text-align: center;
+}
+
+li {
+    margin: 0px 32px;
+}

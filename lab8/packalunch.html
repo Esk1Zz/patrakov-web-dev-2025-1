@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Собрать ланч - Food Construct</title>
+    <link rel="stylesheet" href="styles/mainpage.css" />
+    <link rel="stylesheet" href="styles/packalunch.css" />
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>Food Construct</h1>
+            <nav>
+                <a href="index.html">О нас</a>
+                <a href="packalunch.html" class="active">Собрать ланч</a>
+                <a href="orders.html">Оформить заказ</a>
+                <a href="order-list.html">Заказы</a>
+                <a href="index.html#contacts">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container"></div>
+    </main>
+
+    <div id="order-panel" class="order-panel" style="display: none;">
+        <div class="order-panel-content">
+            <div class="order-panel-total">
+                <span>Стоимость заказа: </span>
+                <span id="order-panel-total-price">0₽</span>
+            </div>
+            <a href="orders.html" id="order-panel-link" class="order-panel-link">Перейти к оформлению</a>
+        </div>
+    </div>
+
+    <footer id="contacts">
+        <div class="container">
+            <p>Позвонить нам: <a href="tel:+70000000000">+7 (000) 000-00-00</a></p>
+        </div>
+    </footer>
+
+    <script src="scripts/dishes.js"></script>
+    <script src="scripts/renderDishes.js"></script>
+</body>
+
+</html>

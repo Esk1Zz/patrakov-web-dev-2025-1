@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Собрать ланч - Food Construct</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/mainpage.css">
+    <link rel="stylesheet" href="styles/packalunch.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>Food Construct</h1>
+            <nav>
+                <a href="index.html">О нас</a>
+                <a href="packalunch.html" class="active">Собрать ланч</a>
+                <a href="orders.html">Заказы</a>
+                <a href="index.html#contacts">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section>
+                <h2>Выберите суп</h2>
+                <div class="dishes-grid">
+                    <div class="dish">
+                        <img src="images/packalunch/soups/gazpacho.jpg" alt="Гаспачо">
+                        <p class="price">195₽</p>
+                        <p class="name">Гаспачо</p>
+                        <p class="weight">350 г</p>
+                        <button>Добавить</button>
+                    </div>
+                    <div class="dish">
+                        <img src="images/packalunch/soups/mushroom_soup.jpg" alt="Грибной суп-пюре">
+                        <p class="price">185₽</p>
+                        <p class="name">Грибной суп-пюре</p>
+                        <p class="weight">330 г</p>
+                        <button>Добавить</button>
+                    </div>
+                    <div class="dish">
+                        <img src="images/packalunch/soups/norwegian_soup.jpg" alt="Норвежский суп">
+                        <p class="price">270₽</p>
+                        <p class="name">Норвежский суп</p>
+                        <p class="weight">330 г</p>
+                        <button>Добавить</button>
+                    </div>
+                </div>
+            </section>
+            <section>
+                <h2>Выберите главное блюдо</h2>
+                <div class="dishes-grid">
+                    <div class="dish">
+                        <img src="images/packalunch/main_courses/friedpotatoeswithmushrooms1.jpg"
+                            alt="Жареная картошка с грибами">
+                        <p class="price">150₽</p>
+                        <p class="name">Жареная картошка с грибами</p>
+                        <p class="weight">250 г</p>
+                        <button>Добавить</button>
+                    </div>
+                    <div class="dish">
+                        <img src="images/packalunch/main_courses/lasagna.jpg" alt="Лазанья">
+                        <p class="price">385₽</p>
+                        <p class="name">Лазанья</p>
+                        <p class="weight">310 г</p>
+                        <button>Добавить</button>
+                    </div>
+                    <div class="dish">
+                        <img src="images/packalunch/main_courses/chickencutletsandmashedpotatoes.jpg"
+                            alt="Котлеты из курицы с картофельным пюре">
+                        <p class="price">225₽</p>
+                        <p class="name">Котлеты из курицы с картофельным пюре</p>
+                        <p class="weight">280 г</p>
+                        <button>Добавить</button>
+                    </div>
+                </div>
+            </section>
+            <section>
+                <h2>Выберите напиток</h2>
+                <div class="dishes-grid">
+                    <div class="dish">
+                        <img src="images/packalunch/drinks/orangejuice.jpg" alt="Апельсиновый сок">
+                        <p class="price">120₽</p>
+                        <p class="name">Апельсиновый сок</p>
+                        <p class="weight">300 мл</p>
+                        <button>Добавить</button>
+                    </div>
+
+                    <div class="dish">
+                        <img src="images/packalunch/drinks/applejuice.jpg" alt="Яблочный сок">
+                        <p class="price">90₽</p>
+                        <p class="name">Яблочный сок</p>
+                        <p class="weight">300 мл</p>
+                        <button>Добавить</button>
+                    </div>
+
+                    <div class="dish">
+                        <img src="images/packalunch/drinks/carrotjuice.jpg" alt="Морковный сок">
+                        <p class="price">110₽</p>
+                        <p class="name">Морковный сок</p>
+                        <p class="weight">300 мл</p>
+                        <button>Добавить</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <section class="form">
+        <h2>Сделать заказ</h2>
+        <form action="https://httpbin.org/post" method="post">
+            <div class="all_dish_blocks">
+                <div class="order_block">
+                    <h3>Ваш заказ</h3>
+                    <label for="soup_form">Суп</label>
+                    <select id="soup_form" name="soup" required>
+                        <option value="">----Выберите суп----</option>
+                        <option value="soup_of_day">Гаспачо</option>
+                        <option value="tom_yan">Грибной суп-пюре</option>
+                        <option value="north_soup">Норвежский суп</option>
+                    </select>
+                    <label for="main_form">Главное блюдо</label>
+                    <select id="main_form" name="main" required>
+                        <option value="">----Выберите главное блюдо----</option>
+                        <option value="potato_with_chicken">Жареная картошка с грибами</option>
+                        <option value="shaurma">Лазанья</option>
+                        <option value="kotleta_with_pure">Котлеты из курицы с картофельным пюре</option>
+                    </select>
+                    <label for="drink_form">Напиток</label>
+                    <select id="drink_form" name="drink" required>
+                        <option value="">----Выберите напиток----</option>
+                        <option value="orange_juice">Апельсиновый сок</option>
+                        <option value="apple_juice">Яблочный сок</option>
+                        <option value="carrot_juice">Морковный сок</option>
+                    </select>
+                    <label for="comments">Комментарии к заказу</label>
+                    <textarea id="comments" name="comments" rows="4"></textarea>
+                </div>
+                <div class="client-block">
+                    <h3>Ваши данные</h3>
+                    <label for="name">Имя</label>
+                    <input type="text" id="name" name="name" required>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                    <div class="checkbox-label">
+                        <input class="checkbox-label-check" type="checkbox" name="subscribe" id="checkbox" checked>
+                        <label for="checkbox">Получать информацию о скидках и акциях</label>
+                    </div>
+                    <label for="phone">Номер телефона</label>
+                    <input type="tel" id="phone" name="phone" required>
+                    <label for="address">Адрес доставки</label>
+                    <input type="text" id="address" name="address" required>
+                    <p class="note">Доставка осуществляется только по Москве</p>
+                    <fieldset class="time-of-order">
+                        <legend>Время доставки:</legend>
+                        <div class="radio-group">
+                            <label>
+                                <input class="radio-group-button" type="radio" name="order_time_type" value="fast"
+                                    required>
+                                Как можно скорее
+                            </label>
+                            <label>
+                                <input class="radio-group-button" type="radio" name="order_time_type" value="by_time">
+                                К указанному времени
+                            </label>
+                        </div>
+                    </fieldset>
+                    <label for="delivery_time">Укажите время доставки</label>
+                    <input type="time" id="delivery_time" name="delivery_time" min="07:00" max="23:00" step="300">
+                    <p class="note">Доступное время доставки с 7:00 до 23:00</p>
+                    <div class="form-buttons">
+                        <button class="form-buttons-reset" type="reset">Сбросить</button>
+                        <button class="form-buttons-submit" type="submit">Отправить</button>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </section>
+    <footer id="contacts">
+        <div class="container">
+            <p>Позвонить нам: <a href="tel:+70000000000">+7 (000) 000-00-00</a></p>
+        </div>
+    </footer>
+</body>
+
+</html>

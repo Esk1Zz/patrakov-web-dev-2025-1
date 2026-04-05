@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Собрать ланч - Food Construct</title>
+    <link rel="stylesheet" href="styles/mainpage.css" />
+    <link rel="stylesheet" href="styles/packalunch.css" />
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>Food Construct</h1>
+            <nav>
+                <a href="index.html">О нас</a>
+                <a href="packalunch.html" class="active">Собрать ланч</a>
+                <a href="orders.html">Заказы</a>
+                <a href="index.html#contacts">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container"></div>
+    </main>
+
+    <section class="form">
+        <h2>Сделать заказ</h2>
+        <form action="https://httpbin.org/post" method="post">
+            <div class="all_dish_blocks">
+                <div class="order_block">
+                    <h3>Ваш заказ</h3>
+
+                    <h4 style="display: none;">Суп</h4>
+                    <div id="order-soup"></div>
+
+                    <h4 style="display: none;">Главное блюдо</h4>
+                    <div id="order-main"></div>
+
+                    <h4 style="display: none;">Напиток</h4>
+                    <div id="order-drink"></div>
+
+                    <div id="order-total"></div>
+
+                    <label for="comments">Комментарии к заказу</label>
+                    <textarea id="comments" name="comments" rows="4"></textarea>
+
+                    <input type="hidden" id="soup_keyword" name="soup">
+                    <input type="hidden" id="main_keyword" name="main">
+                    <input type="hidden" id="drink_keyword" name="drink">
+                </div>
+
+                <div class="client-block">
+                    <h3>Ваши данные</h3>
+                    <label for="name">Имя</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <div class="checkbox-label">
+                        <input class="checkbox-label-check" type="checkbox" name="subscribe" id="checkbox" checked>
+                        <label for="checkbox">Получать информацию о скидках и акциях</label>
+                    </div>
+
+                    <label for="phone">Номер телефона</label>
+                    <input type="tel" id="phone" name="phone" required>
+
+                    <label for="address">Адрес доставки</label>
+                    <input type="text" id="address" name="address" required>
+                    <p class="note">Доставка осуществляется только по Москве</p>
+
+                    <fieldset class="time-of-order">
+                        <legend>Время доставки:</legend>
+                        <div class="radio-group">
+                            <label>
+                                <input class="radio-group-button" type="radio" name="order_time_type" value="fast"
+                                    required>
+                                Как можно скорее
+                            </label>
+                            <label>
+                                <input class="radio-group-button" type="radio" name="order_time_type" value="by_time">
+                                К указанному времени
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <label for="delivery_time">Укажите время доставки</label>
+                    <input type="time" id="delivery_time" name="delivery_time" min="07:00" max="23:00" step="300">
+                    <p class="note">Доступное время доставки с 7:00 до 23:00</p>
+
+                    <div class="form-buttons">
+                        <button class="form-buttons-reset" type="reset">Сбросить</button>
+                        <button class="form-buttons-submit" type="submit">Отправить</button>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </section>
+
+    <footer id="contacts">
+        <div class="container">
+            <p>Позвонить нам: <a href="tel:+70000000000">+7 (000) 000-00-00</a></p>
+        </div>
+    </footer>
+
+    <script src="scripts/dishes.js"></script>
+    <script src="scripts/renderDishes.js"></script>
+</body>
+
+</html>

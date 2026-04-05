@@ -1,0 +1,318 @@
+body {
+    font-family: "Alan Sans", sans-serif;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+    padding: 40px;
+    background-color: white;
+}
+
+header {
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    justify-content: center;
+    color: black;
+    font-weight: 600;
+}
+
+nav a.active {
+    color: tomato;
+}
+
+section {
+    margin-bottom: 60px;
+}
+
+section h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.dishes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.dish {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: white;
+    padding: 30px 40px;
+    border-radius: 35px;
+    filter: drop-shadow(17px 19px 24px rgba(0, 0, 0, 0.13));
+    transition: border 0.2s ease, background-color 0.2s ease;
+}
+
+nav a:hover {
+    color: tomato;
+}
+
+.dish:hover {
+    border: 2px solid tomato;
+}
+
+.dish:hover button {
+    background-color: tomato;
+    color: white;
+}
+
+.dish img {
+    width: 100%;
+    border-radius: 35px;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 10px 0 5px;
+}
+
+.name {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 5px 0;
+}
+
+.weight {
+    color: gray;
+    margin: 5px 0 15px;
+}
+
+button {
+    background-color: #f1eee9;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+
+}
+
+footer .container {
+    max-width: 40%;
+    margin: auto;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0;
+}
+
+@media (max-width: 800px) {
+    .dishes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .main-nav {
+        justify-content: space-between;
+    }
+}
+
+@media (max-width: 600px) {
+    h1 {
+        text-align: center;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 18px;
+    }
+
+    section h2 {
+        text-align: center;
+    }
+
+    .dishes-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+.form {
+    padding: 40px 0;
+    background: transparent;
+}
+
+.form>h2 {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.all_dish_blocks {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: start;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.order_block,
+.client-block {
+    background: #fff;
+    padding: 28px 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.order_block h3,
+.client-block h3 {
+    margin: 0 0 16px 0;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.order_block label,
+.client-block label {
+    display: block;
+    font-size: 14px;
+    margin: 12px 0 6px;
+    font-weight: 600;
+}
+
+.order_block select,
+.client-block input[type="text"],
+.client-block input[type="email"],
+.client-block input[type="tel"],
+.client-block input[type="time"],
+.client-block input[type="text"],
+.order_block textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    font-size: 14px;
+    border: 1px solid #bfbfbf;
+    border-radius: 6px;
+    outline: none;
+    background: #fff;
+}
+
+.order_block select,
+.client-block input[type="time"] {
+    height: 40px;
+}
+
+.order_block textarea {
+    min-height: 92px;
+    resize: vertical;
+}
+
+.order_block select:focus,
+.client-block input:focus,
+.order_block textarea:focus {
+    border-color: tomato;
+    box-shadow: 0 0 0 3px rgba(255, 99, 71, 0.06);
+}
+
+.meals_form .note {
+    margin: 8px 0 0;
+    font-size: 12px;
+    color: #666;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.checkbox-label input.checkbox-label-check {
+    width: 18px;
+    height: 18px;
+}
+
+.time-of-order {
+    border: none;
+    margin-top: 12px;
+}
+
+.time-of-order legend {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.radio-group {
+    margin-top: 5px;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.radio-group .radio-group-button {
+    width: 16px;
+    height: 16px;
+}
+
+.form-buttons {
+    margin-top: 14px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.form-buttons-reset,
+.form-buttons-submit {
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    border: 1px solid #222;
+    background: white;
+}
+
+.form-buttons-reset:hover {
+    background: white;
+}
+
+.form-buttons-submit {
+    background: white;
+}
+
+.form-buttons-submit:hover {
+    background: tomato;
+    border-color: tomato;
+}
+
+.form-buttons-reset:hover {
+    background: tomato;
+    border-color: tomato;
+}
+
+.order_block select option[value=""] {
+    color: #999;
+}
+
